@@ -15,6 +15,7 @@ A Java desktop application that allows users to upload PDFs or images and ask qu
 - Java Development Kit (JDK) 8 or higher
 - SQLite JDBC Driver (included in project)
 
-##How to use
--Paste your gemini API key in GeminiServices
--add the External Jars to your project
+## How to use
+- Paste your gemini API key in GeminiServices
+- add the External Jars to your project
+
